@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain_community
+langchain_groq
+faiss-cpu
+beautifulsoup4
+requests
+python-dotenv
